@@ -46,3 +46,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.agy-quota.plist
 launchctl bootout gui/$(id -u)/local.agy-quota
 rm ~/Library/LaunchAgents/local.agy-quota.plist ~/.local/bin/agy-quota ~/Library/Logs/agy-quota.*log*
 ```
+
+## 许可证
+
+[MIT](LICENSE)
